@@ -1,0 +1,27 @@
+seq_len: 30
+d_model: 256
+nhead: 4
+num_layers: 2
+batch_size: 32
+lr: 0.001
+epochs: 50
+
+features:
+  - Close
+  - High
+  - Low
+  - Volume
+  - Return
+  - Range
+  - RSI
+  - MACD
+  - MACD_signal
+  - MACD_hist
+  - MA20
+  - BB_upper
+  - BB_lower
+  - MA5
+
+ticker: "431A.T"
+period: "2y"
+interval: "1d"
